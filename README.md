@@ -19,5 +19,5 @@ Al-Fazal Furniture is a multi-page online furniture store developed from scratch
 2. Open the project folder and launch `index.html` in any web browser.
 
 ## Group Members
-1. Shehryar Fazal (26F-3130)
+1. Shehryar Fazal
 2. Saad Imran
